@@ -1,7 +1,7 @@
 _**Important files :**_  
 config file - ./karma.conf.js  
-starting point - ./src/test.ts  
-test folder - ./src/modules/test  
+starting point to load all test files - ./src/test.ts  
+test folder containing tests- ./src/modules/test  
 reports folder - ./reports  
 
 ***
